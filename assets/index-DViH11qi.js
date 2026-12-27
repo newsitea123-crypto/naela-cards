@@ -3,5 +3,5 @@
 ${location.origin.includes(`localhost`)?``:location.origin+location.pathname+`#try`}`.trim())}),u(`#again`).onclick=()=>{J(`photo`),q(),V.firstChild.focus({preventScroll:!0})},q(),u(`.strip`).innerHTML=[0,1,0,`bench`,1,0,1,0].map((e,t)=>`<span class="st" style="--k:${t}">${e===`bench`?z(`photo`,e):z(``,null,e)}</span>`).join(``),u(`.hs`).innerHTML=[0,1,`beach`,0,1].map((e,t)=>`<div class="hc p${t}">${e===`beach`?z(`photo`,e):z(``,null,e)}</div>`).join(``)+[1,`longing`,0,1].map((e,t)=>`<div class="hc w${t}">${e===`longing`?z(`word`,e):z(``,null,e)}</div>`).join(``);var Z=1,Q=u(`#gift`),$=()=>{u(`#n`).textContent=Z,u(`#less`).setAttribute(`aria-disabled`,Z===1),u(`#more`).setAttribute(`aria-disabled`,Z===10),u(`#go`).href=(e=>`https://wa.me/${d}?text=${encodeURIComponent(e+`
 (وصلت من الموقع)`)}`)(`مرحبًا Naela، أرغب بطلب ${(e=>e===1?`علبة واحدة`:e===2?`علبتين`:`${e} علب`)(Z)} من «عندما تتحدّث الطبيعة»${Q.checked?`، كهدية`:``}.${W.word?`
 اخترت في الموقع: صورة «${R(`photo`,W.photo)}» وكلمة «${R(`word`,W.word)}».`:``}
-سعر الإطلاق: ${Z*199} ₪.
+المجموع: ${Z*199} ₪ (سعر الإطلاق).
 كيف التوصيل؟`),u(`#sum`).textContent=`${Z*199} ₪`};u(`#less`).onclick=()=>{Z>1&&Z--,$()},u(`#more`).onclick=()=>{Z<10&&Z++,$()},u(`form`).onsubmit=e=>e.preventDefault(),Q.onchange=$,$();
